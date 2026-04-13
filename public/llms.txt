@@ -1,0 +1,49 @@
+# Hellum Hub
+
+> Ambient AI That Follows Your Whole Day
+
+Hellum Hub is a mesh-networked ambient AI ecosystem with shared memory across multiple physical and software nodes. It provides one continuous ambient intelligence layer that does not reset when you move between environments.
+
+## System Architecture
+
+The core voice chain operates on a hybrid edge-cloud processing pipeline:
+Wake word -> Voice Activity Detection (VAD) -> Speech-to-Text (STT) -> Large Language Model (LLM) -> Text-to-Speech (TTS)
+
+## Core Features
+
+1. **Unified Memory**: One shared memory layer across every node. A thought captured on the move is available at the desk, in the car, or inside the helmet.
+2. **Mesh-Native Handoff**: ESP32 hardware nodes relay locally over mesh paths. Software nodes inherit the same intelligence layer for continuous transition.
+3. **Purpose-Built Presence**: Each node is tuned for a real environment, but the underlying assistant identity remains the same.
+
+## The 5 Nodes
+
+### 1. Hellum Tabletop Hub (Status: Built Prototype)
+- **Environment**: Desk / Home
+- **Form factor**: ESP32 hardware hub
+- **Role**: Primary local context anchor for smart home control, research, and scheduling.
+
+### 2. Hellum Computer Assistant (Status: Early Software)
+- **Environment**: Desktop / Laptop
+- **Form factor**: Software-only native assistant
+- **Role**: Voice-native OS layer for files, tasks, and information retrieval.
+
+### 3. Hellum Pendant (Status: Built Prototype)
+- **Environment**: On the move
+- **Form factor**: ESP32 wearable locket
+- **Role**: Discreet wearable memory capture without screen dependency.
+
+### 4. Hellum Auto (Status: Concept Integration)
+- **Environment**: In the car
+- **Form factor**: Software-only infotainment integration
+- **Role**: Driving handoff surface for navigation, communications, and audio.
+
+### 5. Hellum Helmet Connector (Status: Concept Hardware)
+- **Environment**: Ride / Road
+- **Form factor**: Helmet-mounted hardware add-on
+- **Role**: High-attention mobile surface for navigation prompts and critical alerts.
+
+## Project Status
+
+- **Built**: Tabletop Hub and Pendant hardware prototypes exist.
+- **In Progress**: Shared memory layer development for cross-node state.
+- **In Development**: Computer and Auto software integrations.
