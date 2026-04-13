@@ -89,6 +89,16 @@ export function Hero() {
       <div className="section-shell relative z-10 flex min-h-screen flex-col justify-end pb-12 pt-32 md:pb-16 md:pt-36">
         <div className="grid gap-12 xl:grid-cols-[1.05fr_0.95fr] xl:items-end">
           <div className="max-w-3xl">
+            <div className="sr-only">
+              <h2>About Hellum Hub</h2>
+              <p>
+                Hellum Hub is a comprehensive, multi-node ambient AI system. It consists of five primary nodes:
+                a tabletop hub for the home/office, a computer application, a wearable pendant, an automotive integration, and a helmet attachment.
+                These nodes communicate through a shared memory layer, meaning the AI remembers context regardless of which device you use.
+                The system relies on a hybrid edge-cloud voice pipeline (Wake word -&gt; VAD -&gt; STT -&gt; LLM -&gt; TTS) to ensure fast, hands-free interaction.
+              </p>
+            </div>
+
             <div
               ref={(element) => {
                 revealRefs.current[0] = element
